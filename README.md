@@ -1,6 +1,6 @@
 # EVA-01 / NERV Cockpit Watch Face (Wear OS)
 
-![EVA-01 Watch Face Preview](preview.png)
+![EVA-01 Watch Face Preview](pictures/preview.png)
 
 **Evangelion Unit-01** ve **NERV** kokpit arayüzünden esinlenilerek **Watch Face Studio (WFS)** ile tasarlanmış, **Samsung Galaxy Watch6 Classic** ve diğer **Wear OS** saatlerle uyumlu özel saat kadranı.
 
